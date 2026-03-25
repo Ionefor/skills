@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERP Task Implementation Planner"
+  short_description: "Build an implementation plan from an ERP task, its epic, and the epic implementation plan."
+  default_prompt: "Use $erp-task-implementation-planner to read an ERP task, its related epic, the epic implementation plan link from epic comments, inspect the current repository, and return an implementation plan in chat."
